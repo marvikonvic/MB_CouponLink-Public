@@ -1,0 +1,10 @@
+# Presentation-only repository allowlist
+*
+!.gitignore
+!README.md
+!LICENSE.md
+!docs/
+docs/*
+!docs/screenshots/
+docs/screenshots/*
+!docs/screenshots/*.png
