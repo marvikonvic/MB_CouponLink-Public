@@ -1,5 +1,7 @@
 # MB CouponLink for Magento 2
 
+![MB CouponLink - Share coupon links and QR codes in Magento 2](docs/screenshots/readme-banner-en.png)
+
 [![Version](https://img.shields.io/badge/version-1.1.3-0A66C2.svg)](https://github.com/marvikonvic/MB_CouponLink-Public)
 [![Magento](https://img.shields.io/badge/Magento-2.4.7--p3%20to%202.4.9.x-EE672F.svg?logo=magento&logoColor=white)](#compatibility)
 [![PHP](https://img.shields.io/badge/PHP-8.2--8.5-777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
